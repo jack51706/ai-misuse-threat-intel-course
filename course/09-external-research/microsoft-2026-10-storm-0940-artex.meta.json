@@ -1,0 +1,24 @@
+{
+  "id": "microsoft-2026-10-storm-0940-artex",
+  "org": "Microsoft Threat Intelligence",
+  "org_zh": "微軟威脅情報團隊",
+  "title": "AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise",
+  "title_zh": "ARTEX 代理框架與供應鏈入侵",
+  "published": "2026-10-21",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
+  "source_type": "official-threat-report",
+  "related_modules": [
+    "01-cyber"
+  ],
+  "related_materials": [
+    "01-cyber/00-cyber-trends-and-skills.md",
+    "01-cyber/GTG-10007-exploit-foundry.md",
+    "01-cyber/GTG-20006-russian-espionage.md",
+    "01-cyber/GTG-50021-fake-reseller.md",
+    "01-cyber/GTG-50020-ai-supply-chain.md",
+    "_shared/02-claude-safeguards-and-bypass-paths.md",
+    "_shared/04-evidence-and-methods.md"
+  ],
+  "summary_zh": "模型無關的開源代理框架 ARTEX 把 OAuth 濫用加速到機器速度，3 小時取得雲端特權，微軟全程未指名任何模型。",
+  "added": "2026-10-26"
+}

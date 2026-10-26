@@ -1,0 +1,27 @@
+{
+  "id": "anthropic-2026-10-strengthening-distillation-defenses",
+  "org": "Anthropic",
+  "org_zh": "Anthropic",
+  "title": "Strengthening our defenses against distillation attacks",
+  "title_zh": "蒸餾防線成效與跨供應商降載",
+  "published": "2026-10-12",
+  "url": "https://www.anthropic.com/news/distillation-defenses",
+  "source_type": "industry",
+  "related_modules": [
+    "07-distillation",
+    "03-surveillance"
+  ],
+  "related_materials": [
+    "07-distillation/00-distillation-intro-and-mitigations.md",
+    "07-distillation/GTG-16006-zhipu.md",
+    "07-distillation/GTG-16002-moonshot.md",
+    "07-distillation/GTG-16005-alibaba.md",
+    "07-distillation/GTG-16012-16003-sensetime-minimax.md",
+    "03-surveillance/00-surveillance-intro.md",
+    "05-bio/case2-weak-model-limit.md",
+    "_shared/02-claude-safeguards-and-bypass-paths.md",
+    "_shared/04-evidence-and-methods.md"
+  ],
+  "summary_zh": "首度公布反蒸餾成效（降 90 到 99%），同時自承尚未遇到真正精密的對手，並記錄 Zhipu 改用他家模型的降載實證。",
+  "added": "2026-10-26"
+}

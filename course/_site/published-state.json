@@ -1,5 +1,5 @@
 {
- "published": "2026-10-19T01:33:54",
+ "published": "2026-10-26T01:38:40",
  "files": {
   "shared/01-cross-cutting-analysis.html": {
    "local": "_site/content/shared/01-cross-cutting-analysis.html",
@@ -268,8 +268,8 @@
   },
   "09-external-research/00-external-research-intro.html": {
    "local": "_site/content/09-external-research/00-external-research-intro.html",
-   "sha256": "3357e2b4f74ce1fad64703fea39c3fb593ed8eb087537a907df9367f6954618c",
-   "bytes": 22439
+   "sha256": "053bb3f47fb873e0c69ab47cd21ec6a8c971a1ed3be0cc172ef7ba76100698de",
+   "bytes": 23598
   },
   "09-external-research/anthropic-2025-04-malicious-uses-report.html": {
    "local": "_site/content/09-external-research/anthropic-2025-04-malicious-uses-report.html",
@@ -301,6 +301,11 @@
    "sha256": "30e5130bda0e22750bbcea6a7e392ff07482422717bbc48c0e34fef044fb4d62",
    "bytes": 49629
   },
+  "09-external-research/anthropic-2026-10-strengthening-distillation-defenses.html": {
+   "local": "_site/content/09-external-research/anthropic-2026-10-strengthening-distillation-defenses.html",
+   "sha256": "0be2caf41eebf2cf902b65ff164305059b53c70299be80f3b28bb8f1f41fe73a",
+   "bytes": 87337
+  },
   "09-external-research/anthropic-2026-10-unintended-model-actions.html": {
    "local": "_site/content/09-external-research/anthropic-2026-10-unintended-model-actions.html",
    "sha256": "ee445fb854fb99b9f3fac9cbcbb31619c127bfde07baa621bfbded9ec0b7144a",
@@ -310,6 +315,11 @@
    "local": "_site/content/09-external-research/anthropic-2026-10-us-midterms.html",
    "sha256": "91a0c96834d7fa5f84a010fae395a56b3c35e8b04d1cd9f6943718512dee7c88",
    "bytes": 66135
+  },
+  "09-external-research/anthropic-2026-10-usage-policy-update.html": {
+   "local": "_site/content/09-external-research/anthropic-2026-10-usage-policy-update.html",
+   "sha256": "fb0a321b75f0415a0ebf0f42a8f3ee94173470a23a679dc8c5cd0de81e90a718",
+   "bytes": 90543
   },
   "09-external-research/arxiv-2024-04-one-day-agent-benchmark.html": {
    "local": "_site/content/09-external-research/arxiv-2024-04-one-day-agent-benchmark.html",
@@ -401,6 +411,11 @@
    "sha256": "77d065797861028b6b5a8ca700603f7850912161b6e80cdd62d9c23018a29dd3",
    "bytes": 69863
   },
+  "09-external-research/microsoft-2026-10-storm-0940-artex.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-10-storm-0940-artex.html",
+   "sha256": "a730dfe55e366af1c4946a0bd3cc4df9a33bfc216669592c1a74382cda742c52",
+   "bytes": 85298
+  },
   "09-external-research/moda-2026-01-public-sector-ai-playbook.html": {
    "local": "_site/content/09-external-research/moda-2026-01-public-sector-ai-playbook.html",
    "sha256": "a78c336d2225bdb52041dd1f0936b2c4ac5af98b2a0bf0041993987505b85806",
@@ -468,8 +483,8 @@
   },
   "index.html": {
    "local": "_site/index.html",
-   "sha256": "ab956f32c86a9838e3940301dd907120520bc330d639f0854460040f4ebed908",
-   "bytes": 56330
+   "sha256": "465a9d03e18e19b2f8ad49df41f5a9890544b9824d2d7ce1f4bdfc400a43881f",
+   "bytes": 57810
   },
   "downloads/course-labs.zip": {
    "local": "_site/downloads/course-labs.zip",

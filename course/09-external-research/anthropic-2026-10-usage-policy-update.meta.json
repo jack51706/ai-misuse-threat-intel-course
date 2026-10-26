@@ -1,0 +1,30 @@
+{
+  "id": "anthropic-2026-10-usage-policy-update",
+  "org": "Anthropic",
+  "org_zh": "Anthropic",
+  "title": "2026 Usage Policy update",
+  "title_zh": "使用政策改版與政府客戶例外",
+  "published": "2026-10-08",
+  "url": "https://www.anthropic.com/news/2026-usage-policy-update",
+  "source_type": "industry",
+  "related_modules": [
+    "02-influence",
+    "03-surveillance",
+    "04-weapons"
+  ],
+  "related_materials": [
+    "02-influence/00-influence-intro-and-breakout-scale.md",
+    "02-influence/GTG-54002-influence-as-a-service.md",
+    "02-influence/GTG-24015-russian-state-media.md",
+    "03-surveillance/00-surveillance-intro.md",
+    "03-surveillance/GTG-14020-religious-affairs-taiwan-church.md",
+    "03-surveillance/GTG-14022-public-opinion-monitoring-taiwan.md",
+    "03-surveillance/GTG-50027-mali-mass-interception.md",
+    "04-weapons/00-weapons-intro-and-safeguards.md",
+    "04-weapons/GTG-17001-fire-control-spec.md",
+    "04-weapons/GTG-27005-autonomous-fpv-drone.md",
+    "_shared/04-evidence-and-methods.md"
+  ],
+  "summary_zh": "11-12 生效：武器與監控條款逐字對應本課程案例，選舉條款卻收窄，末尾並保留不公開的政府客戶契約例外。",
+  "added": "2026-10-26"
+}

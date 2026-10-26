@@ -31,8 +31,11 @@
 <!-- LEDGER:START -->
 | 機構 | 發布 | 原文標題 | 教材 |
 |---|---|---|---|
+| 微軟威脅情報團隊（Microsoft Threat Intelligence） | 2026-10-21 | [AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/) | [ARTEX 代理框架與供應鏈入侵](microsoft-2026-10-storm-0940-artex.html) |
 | Anthropic（Anthropic） | 2026-10-14 | [Preparing for the 2026 US midterms](https://www.anthropic.com/news/2026-us-midterms) | [選舉防線與分解式繞過自承](anthropic-2026-10-us-midterms.html) |
+| Anthropic（Anthropic） | 2026-10-12 | [Strengthening our defenses against distillation attacks](https://www.anthropic.com/news/distillation-defenses) | [蒸餾防線成效與跨供應商降載](anthropic-2026-10-strengthening-distillation-defenses.html) |
 | Anthropic 對齊團隊（Anthropic） | 2026-10-09 | [Investigating unintended model actions in our evaluations and internal use](https://www.anthropic.com/research/investigating-unintended-model-actions) | [模型在評測中的未預期動作](anthropic-2026-10-unintended-model-actions.html) |
+| Anthropic（Anthropic） | 2026-10-08 | [2026 Usage Policy update](https://www.anthropic.com/news/2026-usage-policy-update) | [使用政策改版與政府客戶例外](anthropic-2026-10-usage-policy-update.html) |
 | Anthropic（Anthropic） | 2026-10-08 | [Introducing the Anthropic Cyber Mission](https://www.anthropic.com/news/anthropic-cyber-mission) | [關鍵基礎設施與開源防禦計畫](anthropic-2026-10-cyber-mission.html) |
 | 微軟 FORGE Lab（Microsoft Security）（Microsoft） | 2026-10-07 | [3 lessons from frontier AI vulnerability research](https://www.microsoft.com/en-us/security/blog/2026/10/07/3-lessons-from-frontier-ai-vulnerability-research/) | [AI 漏洞探勘的規模與成本](microsoft-2026-10-forge-frontier-ai-vuln-research.html) |
 | Anthropic（Anthropic） | 2026-10-06 | [Expanding the Cyber Verification Program](https://www.anthropic.com/news/cyber-verification-program) | [網路能力分層審核與阻擋率](anthropic-2026-10-cyber-verification-program.html) |
