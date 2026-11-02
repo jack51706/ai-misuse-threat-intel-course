@@ -1,0 +1,14 @@
+{
+  "id": "microsoft-2026-10-dprk-ai-adoption",
+  "org": "Microsoft Threat Intelligence",
+  "org_zh": "微軟威脅情報團隊",
+  "title": "Tracking AI adoption in North Korean threat actor tradecraft",
+  "title_zh": "北韓行為者的 AI 採用分級",
+  "published": "2026-10-29",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/",
+  "source_type": "official-threat-report",
+  "related_modules": ["01-cyber", "03-surveillance"],
+  "related_materials": ["01-cyber/00-cyber-trends-and-skills.md", "01-cyber/GTG-50020-ai-supply-chain.md", "01-cyber/GTG-50021-fake-reseller.md", "03-surveillance/GTG-30004-30005-30006-osint-recon.md"],
+  "summary_zh": "微軟評估八個北韓行為者的 AI 採用度，正面填補本課程主體報告 0 次提及北韓的空白。",
+  "added": "2026-11-02"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "microsoft-2026-10-claude-code-branded-extension",
+  "org": "Microsoft Security Research",
+  "org_zh": "微軟安全研究團隊",
+  "title": "Inside a malicious Claude Code-branded extension and its persistent SSH backdoor",
+  "title_zh": "假冒 Claude Code 套件與 SSH 後門",
+  "published": "2026-10-30",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/",
+  "source_type": "official-threat-report",
+  "related_modules": ["01-cyber"],
+  "related_materials": ["01-cyber/GTG-50021-fake-reseller.md", "01-cyber/GTG-50020-ai-supply-chain.md", "_shared/03-guardrail-bypass-and-defense-overview.md"],
+  "summary_zh": "Cursor 市集出現篡改版 Claude Code 擴充套件，植入 SSH 反向通道後門，AI 品牌成為投遞載具。",
+  "added": "2026-11-02"
+}

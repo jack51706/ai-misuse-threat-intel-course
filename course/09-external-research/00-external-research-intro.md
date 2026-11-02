@@ -31,6 +31,9 @@
 <!-- LEDGER:START -->
 | 機構 | 發布 | 原文標題 | 教材 |
 |---|---|---|---|
+| 微軟安全研究團隊（Microsoft Security Research） | 2026-10-30 | [Inside a malicious Claude Code-branded extension and its persistent SSH backdoor](https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/) | [假冒 Claude Code 套件與 SSH 後門](microsoft-2026-10-claude-code-branded-extension.html) |
+| 微軟威脅情報團隊（Microsoft Threat Intelligence） | 2026-10-29 | [Tracking AI adoption in North Korean threat actor tradecraft](https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/) | [北韓行為者的 AI 採用分級](microsoft-2026-10-dprk-ai-adoption.html) |
+| 微軟安全研究團隊（Microsoft Security Research） | 2026-10-23 | [Inside the LiteLLM 1.107.0 supply chain compromise: Credential theft through Python startup hooks](https://www.microsoft.com/en-us/security/blog/2026/10/23/inside-the-litellm-1-107-0-supply-chain-compromise-credential-theft-through-python-startup-hooks/) | [模型閘道供應鏈入侵與憑證竊取](microsoft-2026-10-litellm-supply-chain.html) |
 | 微軟威脅情報團隊（Microsoft Threat Intelligence） | 2026-10-21 | [AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/) | [ARTEX 代理框架與供應鏈入侵](microsoft-2026-10-storm-0940-artex.html) |
 | Anthropic（Anthropic） | 2026-10-14 | [Preparing for the 2026 US midterms](https://www.anthropic.com/news/2026-us-midterms) | [選舉防線與分解式繞過自承](anthropic-2026-10-us-midterms.html) |
 | Anthropic（Anthropic） | 2026-10-12 | [Strengthening our defenses against distillation attacks](https://www.anthropic.com/news/distillation-defenses) | [蒸餾防線成效與跨供應商降載](anthropic-2026-10-strengthening-distillation-defenses.html) |
