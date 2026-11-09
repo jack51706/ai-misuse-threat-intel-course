@@ -1,0 +1,27 @@
+{
+  "id": "gtig-2026-10-artex-agentic-offensive-frameworks",
+  "org": "Google GTIG",
+  "org_zh": "Google 威脅情報小組與 Mandiant",
+  "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks",
+  "title_zh": "ARTEX 與代理式攻擊框架",
+  "published": "2026-10-30",
+  "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
+  "source_type": "official-threat-report",
+  "related_modules": [
+    "01-cyber"
+  ],
+  "related_materials": [
+    "01-cyber/GTG-10007-exploit-foundry.md",
+    "01-cyber/GTG-20006-russian-espionage.md",
+    "01-cyber/GTG-50029-hacktivist.md",
+    "01-cyber/GTG-50014-shinyhunters.md",
+    "01-cyber/00-cyber-trends-and-skills.md",
+    "_shared/01-cross-cutting-analysis.md",
+    "_shared/03-guardrail-bypass-and-defense-overview.md",
+    "_shared/04-evidence-and-methods.md",
+    "09-external-research/microsoft-2026-10-storm-0940-artex.md",
+    "09-external-research/gtig-2026-11-llmjacking.md"
+  ],
+  "summary_zh": "GTIG 給出 ARTEX 六子代理架構與毫秒級時序，並判斷代理式框架以隱蔽換速度，痕跡反而變多。",
+  "added": "2026-11-09"
+}

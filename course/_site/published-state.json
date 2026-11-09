@@ -1,5 +1,5 @@
 {
- "published": "2026-11-02T01:36:29",
+ "published": "2026-11-09T01:39:13",
  "files": {
   "shared/01-cross-cutting-analysis.html": {
    "local": "_site/content/shared/01-cross-cutting-analysis.html",
@@ -268,8 +268,8 @@
   },
   "09-external-research/00-external-research-intro.html": {
    "local": "_site/content/09-external-research/00-external-research-intro.html",
-   "sha256": "67066a214fffd855b5967b2eefcad95e9290a1666c783329a9bbbb41b861096c",
-   "bytes": 25063
+   "sha256": "620881dbcd957d5c6f34bde5c13135b606dba64084bfacca6ccbb8eb2ab56b25",
+   "bytes": 25933
   },
   "09-external-research/anthropic-2025-04-malicious-uses-report.html": {
    "local": "_site/content/09-external-research/anthropic-2025-04-malicious-uses-report.html",
@@ -355,6 +355,16 @@
    "local": "_site/content/09-external-research/gtig-2026-09-vulnerability-trends-ai-era.html",
    "sha256": "f7171d8ebfd9f08af8eed7149b1d954d6bbe682a6f56dec3a973e6c207d7bb5d",
    "bytes": 78124
+  },
+  "09-external-research/gtig-2026-10-artex-agentic-offensive-frameworks.html": {
+   "local": "_site/content/09-external-research/gtig-2026-10-artex-agentic-offensive-frameworks.html",
+   "sha256": "2321d0138af30c9e6be5ebeb83ca99815f05ec22df430f371d4182b0ca1f3dac",
+   "bytes": 99427
+  },
+  "09-external-research/gtig-2026-11-llmjacking.html": {
+   "local": "_site/content/09-external-research/gtig-2026-11-llmjacking.html",
+   "sha256": "18edcfa442239d0ce0fff6155a335485388d0478256a9a48c948fead37ee0fe0",
+   "bytes": 82536
   },
   "09-external-research/hacktron-2026-09-openai-libheif-rce.html": {
    "local": "_site/content/09-external-research/hacktron-2026-09-openai-libheif-rce.html",
@@ -498,8 +508,8 @@
   },
   "index.html": {
    "local": "_site/index.html",
-   "sha256": "05847a9bd181e3ab36e9060e7810f58c9e2a2eaeb1e5f87aa95180d6486fb050",
-   "bytes": 59552
+   "sha256": "e6b2b39ce532d70ae31bdfcd6a1fe3810dde1aff3930cf1fc2b552a1d54b5666",
+   "bytes": 60703
   },
   "downloads/course-labs.zip": {
    "local": "_site/downloads/course-labs.zip",

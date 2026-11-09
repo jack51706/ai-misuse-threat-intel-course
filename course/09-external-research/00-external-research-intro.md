@@ -31,6 +31,8 @@
 <!-- LEDGER:START -->
 | 機構 | 發布 | 原文標題 | 教材 |
 |---|---|---|---|
+| Google 威脅情報小組與 Mandiant（Google GTIG） | 2026-11-02 | [The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources](https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models) | [盜用雲端模型存取與轉售](gtig-2026-11-llmjacking.html) |
+| Google 威脅情報小組與 Mandiant（Google GTIG） | 2026-10-30 | [ARTEX and Friends: Enter Agentic Offensive Frameworks](https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks) | [ARTEX 與代理式攻擊框架](gtig-2026-10-artex-agentic-offensive-frameworks.html) |
 | 微軟安全研究團隊（Microsoft Security Research） | 2026-10-30 | [Inside a malicious Claude Code-branded extension and its persistent SSH backdoor](https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/) | [假冒 Claude Code 套件與 SSH 後門](microsoft-2026-10-claude-code-branded-extension.html) |
 | 微軟威脅情報團隊（Microsoft Threat Intelligence） | 2026-10-29 | [Tracking AI adoption in North Korean threat actor tradecraft](https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/) | [北韓行為者的 AI 採用分級](microsoft-2026-10-dprk-ai-adoption.html) |
 | 微軟安全研究團隊（Microsoft Security Research） | 2026-10-23 | [Inside the LiteLLM 1.107.0 supply chain compromise: Credential theft through Python startup hooks](https://www.microsoft.com/en-us/security/blog/2026/10/23/inside-the-litellm-1-107-0-supply-chain-compromise-credential-theft-through-python-startup-hooks/) | [模型閘道供應鏈入侵與憑證竊取](microsoft-2026-10-litellm-supply-chain.html) |
