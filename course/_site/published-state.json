@@ -1,5 +1,5 @@
 {
- "published": "2026-11-09T01:39:13",
+ "published": "2026-11-16T01:34:52",
  "files": {
   "shared/01-cross-cutting-analysis.html": {
    "local": "_site/content/shared/01-cross-cutting-analysis.html",
@@ -268,8 +268,8 @@
   },
   "09-external-research/00-external-research-intro.html": {
    "local": "_site/content/09-external-research/00-external-research-intro.html",
-   "sha256": "620881dbcd957d5c6f34bde5c13135b606dba64084bfacca6ccbb8eb2ab56b25",
-   "bytes": 25933
+   "sha256": "6f83bd9ebcf52d15386358a12b8041f3e146bb20c638f037f4b22f30e242daa1",
+   "bytes": 27355
   },
   "09-external-research/anthropic-2025-04-malicious-uses-report.html": {
    "local": "_site/content/09-external-research/anthropic-2025-04-malicious-uses-report.html",
@@ -441,6 +441,21 @@
    "sha256": "a730dfe55e366af1c4946a0bd3cc4df9a33bfc216669592c1a74382cda742c52",
    "bytes": 85298
   },
+  "09-external-research/microsoft-2026-11-agentic-secret-hunting.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-11-agentic-secret-hunting.html",
+   "sha256": "5c4855016f2672105b5c6ffd71e9d8436a501c64aac9e4e76fd7a92ea90d86eb",
+   "bytes": 72799
+  },
+  "09-external-research/microsoft-2026-11-artex-financial-sector.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-11-artex-financial-sector.html",
+   "sha256": "c63cb834cf5a5fec4d0590878d79490e1067b06f016f0836b4e52a4390398194",
+   "bytes": 72626
+  },
+  "09-external-research/microsoft-2026-11-post-training-supply-chain.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-11-post-training-supply-chain.html",
+   "sha256": "b305fc24baddc0cc9f7495e5d6c10bacc03b84f1cc910709a549c5b3f32a2ee9",
+   "bytes": 74059
+  },
   "09-external-research/moda-2026-01-public-sector-ai-playbook.html": {
    "local": "_site/content/09-external-research/moda-2026-01-public-sector-ai-playbook.html",
    "sha256": "a78c336d2225bdb52041dd1f0936b2c4ac5af98b2a0bf0041993987505b85806",
@@ -508,8 +523,8 @@
   },
   "index.html": {
    "local": "_site/index.html",
-   "sha256": "e6b2b39ce532d70ae31bdfcd6a1fe3810dde1aff3930cf1fc2b552a1d54b5666",
-   "bytes": 60703
+   "sha256": "d6b5f0ca483414785bc4d8db7a9a3734af4e594d2f6ee0c132b0c1e30d7acddc",
+   "bytes": 62423
   },
   "downloads/course-labs.zip": {
    "local": "_site/downloads/course-labs.zip",

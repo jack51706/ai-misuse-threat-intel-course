@@ -1,0 +1,28 @@
+{
+  "id": "microsoft-2026-11-artex-financial-sector",
+  "org": "Microsoft Threat Intelligence",
+  "org_zh": "微軟威脅情報團隊",
+  "title": "ARTEX abuse expands as cybercriminals target financial sector",
+  "title_zh": "ARTEX 擴散至東南亞金融業",
+  "published": "2026-11-06",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
+  "source_type": "official-threat-report",
+  "related_modules": [
+    "01-cyber",
+    "06-scams"
+  ],
+  "related_materials": [
+    "01-cyber/GTG-50029-hacktivist.md",
+    "01-cyber/00-cyber-trends-and-skills.md",
+    "06-scams/GTG-15001-dating-app-network.md",
+    "_shared/01-cross-cutting-analysis.md",
+    "_shared/04-evidence-and-methods.md",
+    "09-external-research/microsoft-2026-10-storm-0940-artex.md",
+    "09-external-research/gtig-2026-10-artex-agentic-offensive-frameworks.md",
+    "09-external-research/microsoft-2026-11-agentic-secret-hunting.md",
+    "09-external-research/microsoft-2026-09-storm-3168-agentic-cloud.md",
+    "09-external-research/moda-2026-01-public-sector-ai-playbook.md"
+  ],
+  "summary_zh": "柬埔寨叢集 Storm-3358 以 ARTEX 打東南亞金融業，欺敵消耗代理的時間與預算。",
+  "added": "2026-11-16"
+}

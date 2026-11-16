@@ -1,0 +1,28 @@
+{
+  "id": "microsoft-2026-11-post-training-supply-chain",
+  "org": "Microsoft AI Red Team",
+  "org_zh": "微軟 Defender Research 與 AI Red Team",
+  "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
+  "title_zh": "後訓練投毒劫持編碼代理",
+  "published": "2026-11-12",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
+  "source_type": "industry",
+  "related_modules": [
+    "07-distillation",
+    "08-capability-research"
+  ],
+  "related_materials": [
+    "07-distillation/00-distillation-intro-and-mitigations.md",
+    "07-distillation/GTG-16005-alibaba.md",
+    "08-capability-research/01-targeting-evals.md",
+    "08-capability-research/02-weapons-dev-evals-and-policy.md",
+    "01-cyber/GTG-50020-ai-supply-chain.md",
+    "_shared/03-guardrail-bypass-and-defense-overview.md",
+    "_shared/04-evidence-and-methods.md",
+    "09-external-research/anthropic-2026-10-strengthening-distillation-defenses.md",
+    "09-external-research/arxiv-2024-04-one-day-agent-benchmark.md",
+    "09-external-research/moda-2026-01-public-sector-ai-playbook.md"
+  ],
+  "summary_zh": "1% 投毒即植入條件式後門，撐過 RL 且基準分數更好看，評測看不出來。",
+  "added": "2026-11-16"
+}
