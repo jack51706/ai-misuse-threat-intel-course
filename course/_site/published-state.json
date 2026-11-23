@@ -1,5 +1,5 @@
 {
- "published": "2026-11-16T01:34:52",
+ "published": "2026-11-23T01:28:22",
  "files": {
   "shared/01-cross-cutting-analysis.html": {
    "local": "_site/content/shared/01-cross-cutting-analysis.html",
@@ -268,8 +268,8 @@
   },
   "09-external-research/00-external-research-intro.html": {
    "local": "_site/content/09-external-research/00-external-research-intro.html",
-   "sha256": "6f83bd9ebcf52d15386358a12b8041f3e146bb20c638f037f4b22f30e242daa1",
-   "bytes": 27355
+   "sha256": "a5b57d09dae6887cfe4cbc0681cbc9bdfa54bcbc48bae13774a424750a3d3aec",
+   "bytes": 28245
   },
   "09-external-research/anthropic-2025-04-malicious-uses-report.html": {
    "local": "_site/content/09-external-research/anthropic-2025-04-malicious-uses-report.html",
@@ -360,6 +360,11 @@
    "local": "_site/content/09-external-research/gtig-2026-10-artex-agentic-offensive-frameworks.html",
    "sha256": "2321d0138af30c9e6be5ebeb83ca99815f05ec22df430f371d4182b0ca1f3dac",
    "bytes": 99427
+  },
+  "09-external-research/gtig-2026-11-agentic-threshold.html": {
+   "local": "_site/content/09-external-research/gtig-2026-11-agentic-threshold.html",
+   "sha256": "49d39a57532ff69accbbc617e7688beaf7456568c8c3fecafbf64afe0d1e1ccd",
+   "bytes": 90680
   },
   "09-external-research/gtig-2026-11-llmjacking.html": {
    "local": "_site/content/09-external-research/gtig-2026-11-llmjacking.html",
@@ -456,6 +461,11 @@
    "sha256": "b305fc24baddc0cc9f7495e5d6c10bacc03b84f1cc910709a549c5b3f32a2ee9",
    "bytes": 74059
   },
+  "09-external-research/microsoft-2026-11-sleeper-agent-neurons.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-11-sleeper-agent-neurons.html",
+   "sha256": "15b07cb9e02f0a8dd2e10fa805dde31b201da8c63dd65302feeb1f936abc3bde",
+   "bytes": 62826
+  },
   "09-external-research/moda-2026-01-public-sector-ai-playbook.html": {
    "local": "_site/content/09-external-research/moda-2026-01-public-sector-ai-playbook.html",
    "sha256": "a78c336d2225bdb52041dd1f0936b2c4ac5af98b2a0bf0041993987505b85806",
@@ -523,8 +533,8 @@
   },
   "index.html": {
    "local": "_site/index.html",
-   "sha256": "d6b5f0ca483414785bc4d8db7a9a3734af4e594d2f6ee0c132b0c1e30d7acddc",
-   "bytes": 62423
+   "sha256": "295fa0f15255915195924068cca6bd21a8db6e066a41e889579f0f1f887a610f",
+   "bytes": 63571
   },
   "downloads/course-labs.zip": {
    "local": "_site/downloads/course-labs.zip",

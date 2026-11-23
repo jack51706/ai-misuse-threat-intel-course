@@ -1,0 +1,14 @@
+{
+  "id": "microsoft-2026-11-sleeper-agent-neurons",
+  "org": "Microsoft Threat Intelligence",
+  "org_zh": "微軟威脅情報團隊與微軟研究院",
+  "title": "Detecting sleeper agents hiding in AI model neurons",
+  "title_zh": "權重層後門與模型稽核",
+  "published": "2026-11-10",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/10/detecting-sleeper-agents-hiding-in-ai-model-neurons/",
+  "source_type": "industry",
+  "related_modules": ["01-cyber", "07-distillation", "08-capability-research"],
+  "related_materials": ["07-distillation/00-distillation-intro-and-mitigations.md", "08-capability-research/01-targeting-evals.md", "01-cyber/GTG-50020-ai-supply-chain.md"],
+  "summary_zh": "編輯不到 10 個神經元即可植入會通過評測的後門，攻擊面落在對話層防線的另一側；微軟尚未觀察到實際濫用。",
+  "added": "2026-11-23"
+}

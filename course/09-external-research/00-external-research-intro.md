@@ -31,7 +31,9 @@
 <!-- LEDGER:START -->
 | 機構 | 發布 | 原文標題 | 教材 |
 |---|---|---|---|
+| Google 威脅情報小組與 Mandiant（Google GTIG） | 2026-11-16 | [GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) | [首見全自動漏洞利用管線](gtig-2026-11-agentic-threshold.html) |
 | 微軟 Defender Research 與 AI Red Team（Microsoft AI Red Team） | 2026-11-12 | [Trained to betray: How post-training supply chain attacks hijack coding agents](https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/) | [後訓練投毒劫持編碼代理](microsoft-2026-11-post-training-supply-chain.html) |
+| 微軟威脅情報團隊與微軟研究院（Microsoft Threat Intelligence） | 2026-11-10 | [Detecting sleeper agents hiding in AI model neurons](https://www.microsoft.com/en-us/security/blog/2026/11/10/detecting-sleeper-agents-hiding-in-ai-model-neurons/) | [權重層後門與模型稽核](microsoft-2026-11-sleeper-agent-neurons.html) |
 | 微軟威脅情報團隊（Microsoft Threat Intelligence） | 2026-11-06 | [ARTEX abuse expands as cybercriminals target financial sector](https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/) | [ARTEX 擴散至東南亞金融業](microsoft-2026-11-artex-financial-sector.html) |
 | 微軟威脅情報團隊（Microsoft Threat Intelligence） | 2026-11-05 | [Threat actors use agentic AI tooling to find and abuse exposed secrets](https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/) | [代理搜捕外洩 secrets 與雲端濫用](microsoft-2026-11-agentic-secret-hunting.html) |
 | Google 威脅情報小組與 Mandiant（Google GTIG） | 2026-11-02 | [The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources](https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models) | [盜用雲端模型存取與轉售](gtig-2026-11-llmjacking.html) |
