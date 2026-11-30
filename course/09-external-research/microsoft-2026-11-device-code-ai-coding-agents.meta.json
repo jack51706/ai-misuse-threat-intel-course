@@ -1,0 +1,30 @@
+{
+  "id": "microsoft-2026-11-device-code-ai-coding-agents",
+  "org": "Microsoft Security Research",
+  "org_zh": "微軟安全研究團隊",
+  "title": "The risks of device code authentication for AI coding agents",
+  "title_zh": "AI 編碼代理的裝置代碼風險",
+  "published": "2026-11-17",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
+  "source_type": "official-threat-report",
+  "related_modules": [
+    "01-cyber"
+  ],
+  "related_materials": [
+    "01-cyber/GTG-50020-ai-supply-chain.md",
+    "01-cyber/GTG-50021-fake-reseller.md",
+    "01-cyber/GTG-20006-russian-espionage.md",
+    "_shared/01-cross-cutting-analysis.md",
+    "_shared/04-evidence-and-methods.md",
+    "09-external-research/microsoft-2026-09-eviltokens-device-code-phishing.md",
+    "09-external-research/microsoft-2026-04-ai-device-code-phishing.md",
+    "09-external-research/microsoft-2026-11-post-training-supply-chain.md",
+    "09-external-research/microsoft-2026-11-sleeper-agent-neurons.md",
+    "09-external-research/microsoft-2026-10-claude-code-branded-extension.md",
+    "09-external-research/microsoft-2026-11-artex-defender-guide.md",
+    "09-external-research/arxiv-2024-04-one-day-agent-benchmark.md",
+    "09-external-research/moda-2026-01-public-sector-ai-playbook.md"
+  ],
+  "summary_zh": "概念驗證研究：裝置代碼釣魚打上 AI 編碼代理，記憶投毒無法用撤銷憑證清除。",
+  "added": "2026-11-30"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "microsoft-2026-11-artex-defender-guide",
+  "org": "Microsoft Threat Intelligence",
+  "org_zh": "微軟威脅情報團隊",
+  "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+  "title_zh": "ARTEX 防禦者指引與來源揭露",
+  "published": "2026-11-25",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+  "source_type": "official-threat-report",
+  "related_modules": [
+    "01-cyber"
+  ],
+  "related_materials": [
+    "01-cyber/00-cyber-trends-and-skills.md",
+    "01-cyber/GTG-10007-exploit-foundry.md",
+    "01-cyber/GTG-20006-russian-espionage.md",
+    "01-cyber/GTG-50029-hacktivist.md",
+    "_shared/01-cross-cutting-analysis.md",
+    "_shared/04-evidence-and-methods.md",
+    "09-external-research/microsoft-2026-10-storm-0940-artex.md",
+    "09-external-research/microsoft-2026-11-artex-financial-sector.md",
+    "09-external-research/microsoft-2026-10-dprk-ai-adoption.md",
+    "09-external-research/microsoft-2026-11-agentic-secret-hunting.md",
+    "09-external-research/gtig-2026-10-artex-agentic-offensive-frameworks.md",
+    "09-external-research/moda-2026-01-public-sector-ai-playbook.md"
+  ],
+  "summary_zh": "ARTEX 防禦基準文件，首度揭露其開源來源與被中國公司商品化為 ARTEX Pro。",
+  "added": "2026-11-30"
+}

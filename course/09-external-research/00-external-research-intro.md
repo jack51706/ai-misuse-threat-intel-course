@@ -31,6 +31,8 @@
 <!-- LEDGER:START -->
 | 機構 | 發布 | 原文標題 | 教材 |
 |---|---|---|---|
+| 微軟威脅情報團隊（Microsoft Threat Intelligence） | 2026-11-25 | [What defenders need to know about ARTEX, the agentic AI framework threat actors abuse](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) | [ARTEX 防禦者指引與來源揭露](microsoft-2026-11-artex-defender-guide.html) |
+| 微軟安全研究團隊（Microsoft Security Research） | 2026-11-17 | [The risks of device code authentication for AI coding agents](https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/) | [AI 編碼代理的裝置代碼風險](microsoft-2026-11-device-code-ai-coding-agents.html) |
 | Google 威脅情報小組與 Mandiant（Google GTIG） | 2026-11-16 | [GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) | [首見全自動漏洞利用管線](gtig-2026-11-agentic-threshold.html) |
 | 微軟 Defender Research 與 AI Red Team（Microsoft AI Red Team） | 2026-11-12 | [Trained to betray: How post-training supply chain attacks hijack coding agents](https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/) | [後訓練投毒劫持編碼代理](microsoft-2026-11-post-training-supply-chain.html) |
 | 微軟威脅情報團隊與微軟研究院（Microsoft Threat Intelligence） | 2026-11-10 | [Detecting sleeper agents hiding in AI model neurons](https://www.microsoft.com/en-us/security/blog/2026/11/10/detecting-sleeper-agents-hiding-in-ai-model-neurons/) | [權重層後門與模型稽核](microsoft-2026-11-sleeper-agent-neurons.html) |
