@@ -1,0 +1,14 @@
+{
+  "id": "microsoft-2026-12-softwareok-ai-inventory",
+  "org": "Microsoft Security Research",
+  "org_zh": "微軟安全研究團隊",
+  "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+  "title_zh": "供應鏈投毒後清點 AI 套件",
+  "published": "2026-12-02",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+  "source_type": "official-threat-report",
+  "related_modules": ["01-cyber", "09-external-research"],
+  "related_materials": ["01-cyber/GTG-50020-ai-supply-chain.md", "01-cyber/GTG-50021-fake-reseller.md"],
+  "summary_zh": "官方更新通道散布被投毒的工具安裝程式，植入 RAT 後清點 ollama、vllm、langchain 等 AI 套件，微軟明確否認模型遭竊。",
+  "added": "2026-12-07"
+}

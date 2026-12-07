@@ -1,5 +1,5 @@
 {
- "published": "2026-11-30T01:31:41",
+ "published": "2026-12-07T01:31:51",
  "files": {
   "shared/01-cross-cutting-analysis.html": {
    "local": "_site/content/shared/01-cross-cutting-analysis.html",
@@ -268,8 +268,8 @@
   },
   "09-external-research/00-external-research-intro.html": {
    "local": "_site/content/09-external-research/00-external-research-intro.html",
-   "sha256": "7b89107e2cc19198a5c4165a6f415b75c3475297d0b8b81c1e95da60be8cf813",
-   "bytes": 29188
+   "sha256": "47453a795eb3a4b0c18a43b03e5db560f3fd45460ac877604743f447c1fb8e7c",
+   "bytes": 30122
   },
   "09-external-research/anthropic-2025-04-malicious-uses-report.html": {
    "local": "_site/content/09-external-research/anthropic-2025-04-malicious-uses-report.html",
@@ -476,6 +476,16 @@
    "sha256": "15b07cb9e02f0a8dd2e10fa805dde31b201da8c63dd65302feeb1f936abc3bde",
    "bytes": 62826
   },
+  "09-external-research/microsoft-2026-12-cyberstrike-linux-isp.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-12-cyberstrike-linux-isp.html",
+   "sha256": "a63043a64db7721ed9e29e9954267a26332c712c9c95df96fa6a974866aa2c51",
+   "bytes": 76450
+  },
+  "09-external-research/microsoft-2026-12-softwareok-ai-inventory.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-12-softwareok-ai-inventory.html",
+   "sha256": "5f58055f6d4921bf6fca0c159c8d5810cf0238e71faa64918f75215f363d715f",
+   "bytes": 75289
+  },
   "09-external-research/moda-2026-01-public-sector-ai-playbook.html": {
    "local": "_site/content/09-external-research/moda-2026-01-public-sector-ai-playbook.html",
    "sha256": "a78c336d2225bdb52041dd1f0936b2c4ac5af98b2a0bf0041993987505b85806",
@@ -543,8 +553,8 @@
   },
   "index.html": {
    "local": "_site/index.html",
-   "sha256": "63fb01146104c9fff41687b1b03929ae5c054fbbe533cebfdc7ce221c6cb95e0",
-   "bytes": 64717
+   "sha256": "f290afd3cefb296a7221746a1b3a55a2c48be08ee4e64f5209b3a1a5c602c239",
+   "bytes": 65829
   },
   "downloads/course-labs.zip": {
    "local": "_site/downloads/course-labs.zip",

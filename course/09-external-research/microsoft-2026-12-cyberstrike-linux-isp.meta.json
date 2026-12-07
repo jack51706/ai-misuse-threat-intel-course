@@ -1,0 +1,14 @@
+{
+  "id": "microsoft-2026-12-cyberstrike-linux-isp",
+  "org": "Microsoft Security Research",
+  "org_zh": "微軟安全研究團隊",
+  "title": "Threat actors use AI-assisted framework to target Linux systems",
+  "title_zh": "CyberStrikeAI 與 ISP 的 13 分鐘",
+  "published": "2026-12-01",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+  "source_type": "official-threat-report",
+  "related_modules": ["01-cyber", "09-external-research"],
+  "related_materials": ["01-cyber/GTG-10007-exploit-foundry.md", "01-cyber/GTG-50014-shinyhunters.md", "01-cyber/00-cyber-trends-and-skills.md"],
+  "summary_zh": "ISP 入侵 7 分鐘觸及訂戶資料、13 分鐘跨三台主機；微軟逐階段分級 AI 參與度，並指出代理式行動反而留下更大足跡。",
+  "added": "2026-12-07"
+}

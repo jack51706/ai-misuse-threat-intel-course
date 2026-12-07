@@ -31,6 +31,8 @@
 <!-- LEDGER:START -->
 | 機構 | 發布 | 原文標題 | 教材 |
 |---|---|---|---|
+| 微軟安全研究團隊（Microsoft Security Research） | 2026-12-02 | [Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/) | [供應鏈投毒後清點 AI 套件](microsoft-2026-12-softwareok-ai-inventory.html) |
+| 微軟安全研究團隊（Microsoft Security Research） | 2026-12-01 | [Threat actors use AI-assisted framework to target Linux systems](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/) | [CyberStrikeAI 與 ISP 的 13 分鐘](microsoft-2026-12-cyberstrike-linux-isp.html) |
 | 微軟威脅情報團隊（Microsoft Threat Intelligence） | 2026-11-25 | [What defenders need to know about ARTEX, the agentic AI framework threat actors abuse](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) | [ARTEX 防禦者指引與來源揭露](microsoft-2026-11-artex-defender-guide.html) |
 | 微軟安全研究團隊（Microsoft Security Research） | 2026-11-17 | [The risks of device code authentication for AI coding agents](https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/) | [AI 編碼代理的裝置代碼風險](microsoft-2026-11-device-code-ai-coding-agents.html) |
 | Google 威脅情報小組與 Mandiant（Google GTIG） | 2026-11-16 | [GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) | [首見全自動漏洞利用管線](gtig-2026-11-agentic-threshold.html) |
