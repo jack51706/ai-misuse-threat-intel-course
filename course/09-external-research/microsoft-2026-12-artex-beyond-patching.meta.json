@@ -1,0 +1,14 @@
+{
+  "id": "microsoft-2026-12-artex-beyond-patching",
+  "org": "Microsoft Security",
+  "org_zh": "微軟資安",
+  "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+  "title_zh": "修補之後，存取仍在",
+  "published": "2026-12-11",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+  "source_type": "official-threat-report",
+  "related_modules": ["01-cyber", "09-external-research"],
+  "related_materials": ["01-cyber/00-cyber-trends-and-skills.md", "01-cyber/GTG-50020-ai-supply-chain.md", "_shared/01-cross-cutting-analysis.md"],
+  "summary_zh": "ARTEX 在修補窗口內取走 machine key 與應用程式祕密，更新裝完存取仍在；一次行動不到三小時取得高權限雲端存取。",
+  "added": "2026-12-14"
+}

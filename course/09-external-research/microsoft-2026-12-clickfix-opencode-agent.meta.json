@@ -1,0 +1,14 @@
+{
+  "id": "microsoft-2026-12-clickfix-opencode-agent",
+  "org": "Microsoft Threat Intelligence",
+  "org_zh": "微軟威脅情報團隊",
+  "title": "ClickFix campaign targets crypto users with AI coding agent",
+  "title_zh": "編碼代理成為受害端執行引擎",
+  "published": "2026-12-08",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+  "source_type": "official-threat-report",
+  "related_modules": ["01-cyber", "06-scams", "09-external-research"],
+  "related_materials": ["01-cyber/GTG-50021-fake-reseller.md", "01-cyber/00-cyber-trends-and-skills.md", "06-scams/GTG-15001-dating-app-network.md", "_shared/03-guardrail-bypass-and-defense-overview.md"],
+  "summary_zh": "ClickFix 誘餌把正當編碼代理 OpenCode 裝進受害端，以遠端提示詞每小時下任務竊取 cookie，惡意邏輯不在落地檔案裡。",
+  "added": "2026-12-14"
+}

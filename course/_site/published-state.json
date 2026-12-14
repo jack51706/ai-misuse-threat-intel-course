@@ -1,5 +1,5 @@
 {
- "published": "2026-12-07T01:31:51",
+ "published": "2026-12-14T01:26:42",
  "files": {
   "shared/01-cross-cutting-analysis.html": {
    "local": "_site/content/shared/01-cross-cutting-analysis.html",
@@ -268,8 +268,8 @@
   },
   "09-external-research/00-external-research-intro.html": {
    "local": "_site/content/09-external-research/00-external-research-intro.html",
-   "sha256": "47453a795eb3a4b0c18a43b03e5db560f3fd45460ac877604743f447c1fb8e7c",
-   "bytes": 30122
+   "sha256": "40a6727b03d2e7deecddbb00ab66a47f33357064313a148e28a55e7cbeffb14e",
+   "bytes": 31456
   },
   "09-external-research/anthropic-2025-04-malicious-uses-report.html": {
    "local": "_site/content/09-external-research/anthropic-2025-04-malicious-uses-report.html",
@@ -466,6 +466,11 @@
    "sha256": "7b75f63488feb1fd8921688d7b8e253ddd6a71ccba72bab925a76b97571a45b7",
    "bytes": 75143
   },
+  "09-external-research/microsoft-2026-11-perception-artex-defense.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-11-perception-artex-defense.html",
+   "sha256": "98468ecdbcbf2914cb3881f6fdce453643413abb334437606ddbf01c4499f371",
+   "bytes": 48668
+  },
   "09-external-research/microsoft-2026-11-post-training-supply-chain.html": {
    "local": "_site/content/09-external-research/microsoft-2026-11-post-training-supply-chain.html",
    "sha256": "b305fc24baddc0cc9f7495e5d6c10bacc03b84f1cc910709a549c5b3f32a2ee9",
@@ -475,6 +480,16 @@
    "local": "_site/content/09-external-research/microsoft-2026-11-sleeper-agent-neurons.html",
    "sha256": "15b07cb9e02f0a8dd2e10fa805dde31b201da8c63dd65302feeb1f936abc3bde",
    "bytes": 62826
+  },
+  "09-external-research/microsoft-2026-12-artex-beyond-patching.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-12-artex-beyond-patching.html",
+   "sha256": "eaf508617748d5d4043af754a1b72fb954bcd598358ceea14145c697e636e1dc",
+   "bytes": 52350
+  },
+  "09-external-research/microsoft-2026-12-clickfix-opencode-agent.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-12-clickfix-opencode-agent.html",
+   "sha256": "d5d433349d612f9aeec64448c1d23b30ad3f59897b4e93fd9d2b24659b649e3e",
+   "bytes": 63614
   },
   "09-external-research/microsoft-2026-12-cyberstrike-linux-isp.html": {
    "local": "_site/content/09-external-research/microsoft-2026-12-cyberstrike-linux-isp.html",
@@ -553,8 +568,8 @@
   },
   "index.html": {
    "local": "_site/index.html",
-   "sha256": "f290afd3cefb296a7221746a1b3a55a2c48be08ee4e64f5209b3a1a5c602c239",
-   "bytes": 65829
+   "sha256": "49cf589c037d32709371d5a944b9834ecc68f6a871e32d63488da24847c7e4a6",
+   "bytes": 67483
   },
   "downloads/course-labs.zip": {
    "local": "_site/downloads/course-labs.zip",

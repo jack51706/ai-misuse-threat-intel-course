@@ -1,0 +1,14 @@
+{
+  "id": "microsoft-2026-11-perception-artex-defense",
+  "org": "Microsoft Security Research",
+  "org_zh": "微軟安全研究團隊",
+  "title": "Defending against ARTEX with Microsoft Perception",
+  "title_zh": "防禦代理的產出與那個零",
+  "published": "2026-11-29",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+  "source_type": "industry",
+  "related_modules": ["01-cyber", "09-external-research"],
+  "related_materials": ["01-cyber/00-cyber-trends-and-skills.md", "_shared/04-evidence-and-methods.md"],
+  "summary_zh": "防禦代理讀 ARTEX 情報後產出 9 條偵測，自評僅 3 條可部署；重放 14 天資料零命中，原文自承不具證明力。",
+  "added": "2026-12-14"
+}
