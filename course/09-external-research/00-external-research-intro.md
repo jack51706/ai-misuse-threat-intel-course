@@ -31,6 +31,9 @@
 <!-- LEDGER:START -->
 | 機構 | 發布 | 原文標題 | 教材 |
 |---|---|---|---|
+| Anthropic（Responsible Scaling Officer 具名）（Anthropic） | 2026-12-18 | [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) | [封鎖 LLM 預訓練研究用途](anthropic-2026-12-expanding-safeguards-ai-research.html) |
+| Anthropic 威脅情報與 Safeguards 團隊（Anthropic） | 2026-12-15 | [Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) | [GTG-23003 欺騙式招募行動](anthropic-2026-12-deceptive-recruitment-russia.html) |
+| 微軟安全研究團隊（Microsoft Security Research）（Microsoft Security Research） | 2026-12-14 | [Agentic offensive framework used in software supply chain attack affecting hundreds](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) | [更新通道變成可持續改寫的通道](microsoft-2026-12-aof-supply-chain-updater.html) |
 | 微軟資安（Microsoft Security） | 2026-12-11 | [Beyond patching: Protecting your business against AI-enabled attacks like ARTEX](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/) | [修補之後，存取仍在](microsoft-2026-12-artex-beyond-patching.html) |
 | 微軟威脅情報團隊（Microsoft Threat Intelligence） | 2026-12-08 | [ClickFix campaign targets crypto users with AI coding agent](https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/) | [編碼代理成為受害端執行引擎](microsoft-2026-12-clickfix-opencode-agent.html) |
 | 微軟安全研究團隊（Microsoft Security Research） | 2026-12-02 | [Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/) | [供應鏈投毒後清點 AI 套件](microsoft-2026-12-softwareok-ai-inventory.html) |

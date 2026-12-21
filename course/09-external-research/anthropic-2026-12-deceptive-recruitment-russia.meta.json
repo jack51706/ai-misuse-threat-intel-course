@@ -1,0 +1,21 @@
+{
+  "id": "anthropic-2026-12-deceptive-recruitment-russia",
+  "org": "Anthropic",
+  "org_zh": "Anthropic 威脅情報與 Safeguards 團隊",
+  "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+  "title_zh": "GTG-23003 欺騙式招募行動",
+  "published": "2026-12-15",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "source_type": "official-threat-report",
+  "related_modules": ["06-scams", "03-surveillance", "02-influence"],
+  "related_materials": [
+    "06-scams/GTG-15001-dating-app-network.md",
+    "03-surveillance/GTG-34007-iran-surveillance.md",
+    "03-surveillance/GTG-54009-s2t-commercial-spyware.md",
+    "02-influence/GTG-24015-russian-state-media.md",
+    "02-influence/GTG-54002-influence-as-a-service.md",
+    "_shared/02-claude-safeguards-and-bypass-paths.md"
+  ],
+  "summary_zh": "GTG-23003 以假職缺誘騙非洲與南美求職者赴俄參戰，Claude 包辦 CRM、監控 App 與人資後勤，三家供應商同日協同揭露。",
+  "added": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "anthropic-2026-12-expanding-safeguards-ai-research",
+  "org": "Anthropic",
+  "org_zh": "Anthropic（Responsible Scaling Officer 具名）",
+  "title": "Expanding our safeguards on AI research",
+  "title_zh": "封鎖 LLM 預訓練研究用途",
+  "published": "2026-12-18",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source_type": "official-threat-report",
+  "related_modules": ["07-distillation", "08-capability-research"],
+  "related_materials": [
+    "07-distillation/00-distillation-intro-and-mitigations.md",
+    "08-capability-research/01-targeting-evals.md",
+    "05-bio/case2-weak-model-limit.md",
+    "_shared/03-guardrail-bypass-and-defense-overview.md",
+    "_shared/04-evidence-and-methods.md"
+  ],
+  "summary_zh": "Anthropic 自下一代 Opus 起封鎖 LLM 預訓練研究用途，並在訓練層裁切知識，自承蒸餾防線擋不住能力外溢。",
+  "added": "2026-12-21"
+}

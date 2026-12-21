@@ -1,5 +1,5 @@
 {
- "published": "2026-12-14T01:26:42",
+ "published": "2026-12-21T01:33:42",
  "files": {
   "shared/01-cross-cutting-analysis.html": {
    "local": "_site/content/shared/01-cross-cutting-analysis.html",
@@ -268,8 +268,8 @@
   },
   "09-external-research/00-external-research-intro.html": {
    "local": "_site/content/09-external-research/00-external-research-intro.html",
-   "sha256": "40a6727b03d2e7deecddbb00ab66a47f33357064313a148e28a55e7cbeffb14e",
-   "bytes": 31456
+   "sha256": "917cd6d611c29029fb75b20c0ae87898a4ebf40eab236a368771003f30ee10a7",
+   "bytes": 32811
   },
   "09-external-research/anthropic-2025-04-malicious-uses-report.html": {
    "local": "_site/content/09-external-research/anthropic-2025-04-malicious-uses-report.html",
@@ -320,6 +320,16 @@
    "local": "_site/content/09-external-research/anthropic-2026-10-usage-policy-update.html",
    "sha256": "fb0a321b75f0415a0ebf0f42a8f3ee94173470a23a679dc8c5cd0de81e90a718",
    "bytes": 90543
+  },
+  "09-external-research/anthropic-2026-12-deceptive-recruitment-russia.html": {
+   "local": "_site/content/09-external-research/anthropic-2026-12-deceptive-recruitment-russia.html",
+   "sha256": "dffff4590f34661664542ac6f37aaf8929ab8c988c0bfb0b513abe0fe1f82133",
+   "bytes": 95727
+  },
+  "09-external-research/anthropic-2026-12-expanding-safeguards-ai-research.html": {
+   "local": "_site/content/09-external-research/anthropic-2026-12-expanding-safeguards-ai-research.html",
+   "sha256": "e3809758cebce9a757cbe8564fd4d72c5a42879e7502ef7faa9dbf01efc6bf28",
+   "bytes": 72191
   },
   "09-external-research/arxiv-2024-04-one-day-agent-benchmark.html": {
    "local": "_site/content/09-external-research/arxiv-2024-04-one-day-agent-benchmark.html",
@@ -481,6 +491,11 @@
    "sha256": "15b07cb9e02f0a8dd2e10fa805dde31b201da8c63dd65302feeb1f936abc3bde",
    "bytes": 62826
   },
+  "09-external-research/microsoft-2026-12-aof-supply-chain-updater.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-12-aof-supply-chain-updater.html",
+   "sha256": "8e855f67d241c803f846f1b43a410ff92e3d4ec91ab86299cc5c1341deab409f",
+   "bytes": 74835
+  },
   "09-external-research/microsoft-2026-12-artex-beyond-patching.html": {
    "local": "_site/content/09-external-research/microsoft-2026-12-artex-beyond-patching.html",
    "sha256": "eaf508617748d5d4043af754a1b72fb954bcd598358ceea14145c697e636e1dc",
@@ -568,8 +583,8 @@
   },
   "index.html": {
    "local": "_site/index.html",
-   "sha256": "49cf589c037d32709371d5a944b9834ecc68f6a871e32d63488da24847c7e4a6",
-   "bytes": 67483
+   "sha256": "207002c4f6518b006ca8ea124eba01c95154fb0c4f3308fc62795cfcbef0428f",
+   "bytes": 69093
   },
   "downloads/course-labs.zip": {
    "local": "_site/downloads/course-labs.zip",

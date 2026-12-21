@@ -1,0 +1,19 @@
+{
+  "id": "microsoft-2026-12-aof-supply-chain-updater",
+  "org": "Microsoft Security Research",
+  "org_zh": "微軟安全研究團隊（Microsoft Security Research）",
+  "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+  "title_zh": "更新通道變成可持續改寫的通道",
+  "published": "2026-12-14",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+  "source_type": "official-threat-report",
+  "related_modules": ["01-cyber"],
+  "related_materials": [
+    "01-cyber/GTG-50020-ai-supply-chain.md",
+    "01-cyber/GTG-50021-fake-reseller.md",
+    "01-cyber/GTG-50014-shinyhunters.md",
+    "_shared/04-evidence-and-methods.md"
+  ],
+  "summary_zh": "診斷軟體更新通道遭入侵後，蒐集腳本兩小時內改寫七次，影響逾千台裝置；AOF 歸因僅 lower confidence。",
+  "added": "2026-12-21"
+}
