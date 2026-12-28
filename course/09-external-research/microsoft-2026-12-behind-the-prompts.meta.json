@@ -1,0 +1,25 @@
+{
+  "id": "microsoft-2026-12-behind-the-prompts",
+  "org": "Microsoft Security Research",
+  "org_zh": "微軟安全研究與威脅情報團隊",
+  "title": "Behind the prompts: What agentic attackers' own conversations reveal",
+  "title_zh": "攻擊者與代理的對話紀錄",
+  "published": "2026-12-23",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+  "source_type": "official-threat-report",
+  "related_modules": [
+    "01-cyber",
+    "03-surveillance",
+    "06-scams",
+    "07-distillation"
+  ],
+  "related_materials": [
+    "01-cyber/GTG-10007-exploit-foundry.md",
+    "01-cyber/00-cyber-trends-and-skills.md",
+    "03-surveillance/00-surveillance-intro.md",
+    "06-scams/GTG-15001-dating-app-network.md",
+    "_shared/01-cross-cutting-analysis.md"
+  ],
+  "summary_zh": "微軟檢視數百台外露的代理式攻擊框架伺服器，公開攻擊者與 AI 代理的對話、省 token 設定與推論成本。",
+  "added": "2026-12-28"
+}

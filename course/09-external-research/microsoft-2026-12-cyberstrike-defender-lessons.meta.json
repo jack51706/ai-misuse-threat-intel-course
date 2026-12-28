@@ -1,0 +1,14 @@
+{
+  "id": "microsoft-2026-12-cyberstrike-defender-lessons",
+  "org": "Microsoft Security Research",
+  "org_zh": "微軟安全研究團隊",
+  "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+  "title_zh": "CyberStrikeAI 框架側寫與下架",
+  "published": "2026-12-21",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+  "source_type": "official-threat-report",
+  "related_modules": ["01-cyber", "08-capability-research", "09-external-research"],
+  "related_materials": ["01-cyber/00-cyber-trends-and-skills.md", "01-cyber/GTG-10007-exploit-foundry.md", "08-capability-research/02-weapons-dev-evals-and-policy.md", "_shared/02-claude-safeguards-and-bypass-paths.md"],
+  "summary_zh": "CyberStrikeAI 作為代理協調層的架構、ThreatBook 併購與下架開源版，以及同一基礎設施改用 Hounded。",
+  "added": "2026-12-28"
+}

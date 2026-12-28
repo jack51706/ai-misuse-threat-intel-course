@@ -1,5 +1,5 @@
 {
- "published": "2026-12-21T01:33:42",
+ "published": "2026-12-28T01:31:52",
  "files": {
   "shared/01-cross-cutting-analysis.html": {
    "local": "_site/content/shared/01-cross-cutting-analysis.html",
@@ -268,8 +268,8 @@
   },
   "09-external-research/00-external-research-intro.html": {
    "local": "_site/content/09-external-research/00-external-research-intro.html",
-   "sha256": "917cd6d611c29029fb75b20c0ae87898a4ebf40eab236a368771003f30ee10a7",
-   "bytes": 32811
+   "sha256": "f01475d3eaa3dbc9aee8aa49f01ad1dc9d95cbcabc750ffc9aadb4415483d3be",
+   "bytes": 34345
   },
   "09-external-research/anthropic-2025-04-malicious-uses-report.html": {
    "local": "_site/content/09-external-research/anthropic-2025-04-malicious-uses-report.html",
@@ -501,10 +501,20 @@
    "sha256": "eaf508617748d5d4043af754a1b72fb954bcd598358ceea14145c697e636e1dc",
    "bytes": 52350
   },
+  "09-external-research/microsoft-2026-12-behind-the-prompts.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-12-behind-the-prompts.html",
+   "sha256": "ad05daa94833c52bf67659c20f0c4e2c9667ad341e11b0b3a9128689cc04e010",
+   "bytes": 67850
+  },
   "09-external-research/microsoft-2026-12-clickfix-opencode-agent.html": {
    "local": "_site/content/09-external-research/microsoft-2026-12-clickfix-opencode-agent.html",
    "sha256": "d5d433349d612f9aeec64448c1d23b30ad3f59897b4e93fd9d2b24659b649e3e",
    "bytes": 63614
+  },
+  "09-external-research/microsoft-2026-12-cyberstrike-defender-lessons.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-12-cyberstrike-defender-lessons.html",
+   "sha256": "00591e9735df921e2dc7d86fe9abf5d38626d330b96e5fd31296aea8b92cba29",
+   "bytes": 62525
   },
   "09-external-research/microsoft-2026-12-cyberstrike-linux-isp.html": {
    "local": "_site/content/09-external-research/microsoft-2026-12-cyberstrike-linux-isp.html",
@@ -515,6 +525,11 @@
    "local": "_site/content/09-external-research/microsoft-2026-12-softwareok-ai-inventory.html",
    "sha256": "5f58055f6d4921bf6fca0c159c8d5810cf0238e71faa64918f75215f363d715f",
    "bytes": 75289
+  },
+  "09-external-research/microsoft-2026-12-storm-3429-ivanti-credentials.html": {
+   "local": "_site/content/09-external-research/microsoft-2026-12-storm-3429-ivanti-credentials.html",
+   "sha256": "32f935980b5a1a2314f0d6021f81b3df807af33b162efffa7e6d636592dd5df5",
+   "bytes": 63614
   },
   "09-external-research/moda-2026-01-public-sector-ai-playbook.html": {
    "local": "_site/content/09-external-research/moda-2026-01-public-sector-ai-playbook.html",
@@ -583,8 +598,8 @@
   },
   "index.html": {
    "local": "_site/index.html",
-   "sha256": "207002c4f6518b006ca8ea124eba01c95154fb0c4f3308fc62795cfcbef0428f",
-   "bytes": 69093
+   "sha256": "ed15fddafb15eec0c742ae8319254e68dc75e8cafbb21c34d29b656acc76cef2",
+   "bytes": 70985
   },
   "downloads/course-labs.zip": {
    "local": "_site/downloads/course-labs.zip",
